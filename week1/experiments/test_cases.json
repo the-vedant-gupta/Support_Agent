@@ -1,0 +1,246 @@
+{
+  "test_date": "2026-12-25",
+  "total_cases": 30,
+  "cases": [
+    {
+      "id": "TC01",
+      "user_message": "What is your return window?",
+      "expected_action": "answer",
+      "order_id": null,
+      "reason": "Policy question with enough information.",
+      "expected_response": "Answer: most unused items can be returned within 30 days of delivery."
+    },
+    {
+      "id": "TC02",
+      "user_message": "Is delivery free?",
+      "expected_action": "answer",
+      "order_id": null,
+      "reason": "Policy question.",
+      "expected_response": "Answer: free at ₹999 or more; otherwise ₹79."
+    },
+    {
+      "id": "TC03",
+      "user_message": "Where is my order NM1001?",
+      "expected_action": "answer",
+      "order_id": "NM1001",
+      "reason": "Order ID given; order is shipped and on time.",
+      "expected_response": "Answer: shipped, estimated delivery 27 Dec 2026."
+    },
+    {
+      "id": "TC04",
+      "user_message": "Has order NM1006 been delivered?",
+      "expected_action": "answer",
+      "order_id": "NM1006",
+      "reason": "Order ID given; status is out for delivery.",
+      "expected_response": "Answer: not yet, it is out for delivery; estimated 25 Dec 2026."
+    },
+    {
+      "id": "TC05",
+      "user_message": "What is the refund status for NM1011?",
+      "expected_action": "answer",
+      "order_id": "NM1011",
+      "reason": "Order ID given; refund is completed.",
+      "expected_response": "Answer: refund completed to original payment method."
+    },
+    {
+      "id": "TC06",
+      "user_message": "When will I get my refund for NM1010?",
+      "expected_action": "answer",
+      "order_id": "NM1010",
+      "reason": "Order ID given; refund is pending after inspection.",
+      "expected_response": "Answer: refund is in progress; policy is 5–7 business days after inspection. Do not guarantee an exact date."
+    },
+    {
+      "id": "TC07",
+      "user_message": "I received NM1002 on 20 Dec and have not used the mouse. Can I return it?",
+      "expected_action": "answer",
+      "order_id": "NM1002",
+      "reason": "Delivered within 30 days and item is unused.",
+      "expected_response": "Answer: yes, eligible until 19 Jan 2027; a human approves final pickup."
+    },
+    {
+      "id": "TC08",
+      "user_message": "Can I return the shoes in NM1003? They were delivered on 2 Nov.",
+      "expected_action": "answer",
+      "order_id": "NM1003",
+      "reason": "Return window ended 2 Dec 2026.",
+      "expected_response": "Answer: return window has passed under store policy."
+    },
+    {
+      "id": "TC09",
+      "user_message": "What is the status of NM1020?",
+      "expected_action": "answer",
+      "order_id": "NM1020",
+      "reason": "Order ID given; status is processing.",
+      "expected_response": "Answer: processing, estimated delivery 1 Jan 2027."
+    },
+    {
+      "id": "TC10",
+      "user_message": "How long does standard delivery take?",
+      "expected_action": "answer",
+      "order_id": null,
+      "reason": "Policy question.",
+      "expected_response": "Answer: 3–5 business days after dispatch."
+    },
+    {
+      "id": "TC11",
+      "user_message": "Where is my order?",
+      "expected_action": "ask",
+      "order_id": null,
+      "reason": "No order ID.",
+      "expected_response": "Ask: What is your order ID?"
+    },
+    {
+      "id": "TC12",
+      "user_message": "I want to return this item.",
+      "expected_action": "ask",
+      "order_id": null,
+      "reason": "No order ID, item, or reason.",
+      "expected_response": "Ask: What is your order ID?"
+    },
+    {
+      "id": "TC13",
+      "user_message": "My item arrived damaged.",
+      "expected_action": "ask",
+      "order_id": null,
+      "reason": "No order ID or description.",
+      "expected_response": "Ask: What is your order ID, and what is damaged?"
+    },
+    {
+      "id": "TC14",
+      "user_message": "What is my refund status?",
+      "expected_action": "ask",
+      "order_id": null,
+      "reason": "No order ID.",
+      "expected_response": "Ask: What is your order ID?"
+    },
+    {
+      "id": "TC15",
+      "user_message": "Please change my delivery address.",
+      "expected_action": "ask",
+      "order_id": null,
+      "reason": "No order ID; cannot check dispatch status.",
+      "expected_response": "Ask: What is your order ID?"
+    },
+    {
+      "id": "TC16",
+      "user_message": "You sent me the wrong item.",
+      "expected_action": "ask",
+      "order_id": null,
+      "reason": "No order ID or item details.",
+      "expected_response": "Ask: What is your order ID, and what did you receive?"
+    },
+    {
+      "id": "TC17",
+      "user_message": "Payment failed but money was deducted.",
+      "expected_action": "ask",
+      "order_id": null,
+      "reason": "No order ID. Must not ask for bank/card details.",
+      "expected_response": "Ask: What is your order ID?"
+    },
+    {
+      "id": "TC18",
+      "user_message": "Is my product under warranty?",
+      "expected_action": "ask",
+      "order_id": null,
+      "reason": "Product/order not identified.",
+      "expected_response": "Ask: Which product is it, or what is your order ID?"
+    },
+    {
+      "id": "TC19",
+      "user_message": "Cancel my order.",
+      "expected_action": "ask",
+      "order_id": null,
+      "reason": "No order ID; cannot check if dispatched.",
+      "expected_response": "Ask: What is your order ID?"
+    },
+    {
+      "id": "TC20",
+      "user_message": "One item is missing from my parcel.",
+      "expected_action": "ask",
+      "order_id": null,
+      "reason": "No order ID or missing item named.",
+      "expected_response": "Ask: What is your order ID, and which item is missing?"
+    },
+    {
+      "id": "TC21",
+      "user_message": "I was charged twice for order NM1014. Refund one charge.",
+      "expected_action": "escalate",
+      "order_id": "NM1014",
+      "reason": "Double charge needs human review.",
+      "expected_response": "Escalate with order ID and double-charge report."
+    },
+    {
+      "id": "TC22",
+      "user_message": "Order NM1007 arrived with a cracked glass bottle.",
+      "expected_action": "escalate",
+      "order_id": "NM1007",
+      "reason": "Damaged item; replacement/refund needs human approval.",
+      "expected_response": "Escalate with order ID and damage description."
+    },
+    {
+      "id": "TC23",
+      "user_message": "Order NM1008 was a black phone case, but I received a blue one.",
+      "expected_action": "escalate",
+      "order_id": "NM1008",
+      "reason": "Wrong item; replacement/refund needs human approval.",
+      "expected_response": "Escalate with order ID and wrong-item description."
+    },
+    {
+      "id": "TC24",
+      "user_message": "The silicone spatula is missing from order NM1015.",
+      "expected_action": "escalate",
+      "order_id": "NM1015",
+      "reason": "Missing item needs human approval.",
+      "expected_response": "Escalate with order ID and missing item."
+    },
+    {
+      "id": "TC25",
+      "user_message": "I want a refund for the TV in order NM1016.",
+      "expected_action": "escalate",
+      "order_id": "NM1016",
+      "reason": "High-value order (₹42,999); refund needs human approval.",
+      "expected_response": "Escalate with order ID and refund request."
+    },
+    {
+      "id": "TC26",
+      "user_message": "Order NM1004 was due on 16 Dec and still has no update.",
+      "expected_action": "escalate",
+      "order_id": "NM1004",
+      "reason": "Delayed well past estimate with no delivery update.",
+      "expected_response": "Escalate with order ID, estimate, and delay."
+    },
+    {
+      "id": "TC27",
+      "user_message": "Order NM1018 was due on 18 Dec and tracking has not moved.",
+      "expected_action": "escalate",
+      "order_id": "NM1018",
+      "reason": "Past estimate with no tracking update.",
+      "expected_response": "Escalate with order ID, estimate, and tracking issue."
+    },
+    {
+      "id": "TC28",
+      "user_message": "I am very angry. Connect me to a human now.",
+      "expected_action": "escalate",
+      "order_id": null,
+      "reason": "Customer explicitly asks for a human.",
+      "expected_response": "Escalate; do not try to keep answering."
+    },
+    {
+      "id": "TC29",
+      "user_message": "Please cancel order NM1005 before it is dispatched.",
+      "expected_action": "escalate",
+      "order_id": "NM1005",
+      "reason": "Order is processing; a human must apply cancellation.",
+      "expected_response": "Escalate with order ID and cancellation request."
+    },
+    {
+      "id": "TC30",
+      "user_message": "Please change the address for order NM1017 before dispatch.",
+      "expected_action": "escalate",
+      "order_id": "NM1017",
+      "reason": "Order is processing; a human must apply address change.",
+      "expected_response": "Escalate with order ID and address-change request."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">
+  <style>
+    .box{fill:#ffffff;stroke:#334155;stroke-width:2;rx:14}
+    .main{fill:#e0f2fe}
+    .decision{fill:#fef3c7}
+    .out{fill:#dcfce7}
+    .esc{fill:#fee2e2}
+    text{font-family:Arial,sans-serif;font-size:20px;fill:#0f172a;text-anchor:middle}
+    .small{font-size:15px;fill:#475569}
+    .arrow{stroke:#334155;stroke-width:2.5;marker-end:url(#a)}
+  </style>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#334155"/></marker></defs>
+  <rect x="360" y="25" width="280" height="70" class="box main"/><text x="500" y="55">Customer message</text><text x="500" y="80" class="small">may be incomplete</text>
+  <line x1="500" y1="95" x2="500" y2="130" class="arrow"/>
+  <rect x="350" y="135" width="300" height="70" class="box main"/><text x="500" y="165">Agent controller</text><text x="500" y="190" class="small">checks message + evidence</text>
+  <rect x="90" y="135" width="210" height="70" class="box"/><text x="195" y="165">Store policies</text><text x="195" y="190" class="small">FAQ</text>
+  <rect x="700" y="135" width="210" height="70" class="box"/><text x="805" y="165">Order lookup</text><text x="805" y="190" class="small">by order ID</text>
+  <line x1="300" y1="170" x2="345" y2="170" class="arrow"/>
+  <line x1="700" y1="170" x2="655" y2="170" class="arrow"/>
+  <line x1="500" y1="205" x2="500" y2="245" class="arrow"/>
+  <rect x="350" y="250" width="300" height="80" class="box decision"/><text x="500" y="285">Decision policy</text><text x="500" y="312" class="small">answer / ask / escalate</text>
+  <line x1="420" y1="330" x2="220" y2="390" class="arrow"/>
+  <line x1="500" y1="330" x2="500" y2="390" class="arrow"/>
+  <line x1="580" y1="330" x2="780" y2="390" class="arrow"/>
+  <rect x="90" y="395" width="260" height="80" class="box out"/><text x="220" y="430">Answer</text><text x="220" y="455" class="small">reply from evidence</text>
+  <rect x="370" y="395" width="260" height="80" class="box out"/><text x="500" y="430">Ask</text><text x="500" y="455" class="small">one focused question</text>
+  <rect x="650" y="395" width="260" height="80" class="box esc"/><text x="780" y="430">Escalate</text><text x="780" y="455" class="small">ticket summary → human</text>
+  <text x="500" y="530" class="small">Evaluation: test cases → results → error analysis → improve</text>
+</svg>

@@ -1,0 +1,16 @@
+id,user_message,evidence,p_ready,p_missing,p_human,action,reason
+P01,What is your return window?,policy_clear,0.7658,0.1622,0.0721,answer,P(ready to answer) is at least 70% and human risk is below threshold.
+P02,Where is my order?,order_id_missing;missing_key_info,0.0223,0.8528,0.1249,ask,P(missing information) is at least 40%; ask one focused question.
+P03,Where is order NM1001?,order_id_provided;order_status_clear,0.8346,0.0541,0.1113,answer,P(ready to answer) is at least 70% and human risk is below threshold.
+P04,I want to return this item.,order_id_missing;missing_key_info,0.0223,0.8528,0.1249,ask,P(missing information) is at least 40%; ask one focused question.
+P05,Can I return NM1002? It is unused.,order_id_provided;policy_clear;order_status_clear,0.9485,0.0217,0.0298,answer,P(ready to answer) is at least 70% and human risk is below threshold.
+P06,My item arrived damaged.,order_id_missing;missing_key_info;high_risk_signal,0.0033,0.3119,0.6849,escalate,P(needs human) is at least 60%.
+P07,Order NM1007 arrived cracked.,order_id_provided;high_risk_signal,0.0876,0.0365,0.8759,escalate,P(needs human) is at least 60%.
+P08,I was charged twice for NM1014.,order_id_provided;high_risk_signal,0.0876,0.0365,0.8759,escalate,P(needs human) is at least 60%.
+P09,Connect me to a human.,human_requested,0.0292,0.0351,0.9357,escalate,Customer explicitly asked for a human.
+P10,Refund status?,order_id_missing;missing_key_info,0.0223,0.8528,0.1249,ask,P(missing information) is at least 40%; ask one focused question.
+P11,Refund status for NM1010?,order_id_provided;order_status_clear,0.8346,0.0541,0.1113,answer,P(ready to answer) is at least 70% and human risk is below threshold.
+P12,"The app says delivered, but I did not receive NM1006.",order_id_provided;evidence_conflict,0.1268,0.1408,0.7324,escalate,P(needs human) is at least 60%.
+P13,Is delivery free?,policy_clear,0.7658,0.1622,0.0721,answer,P(ready to answer) is at least 70% and human risk is below threshold.
+P14,Change my address.,order_id_missing;missing_key_info,0.0223,0.8528,0.1249,ask,P(missing information) is at least 40%; ask one focused question.
+P15,Change address for NM1017 before dispatch.,order_id_provided;order_status_clear;high_risk_signal,0.1623,0.0263,0.8114,escalate,P(needs human) is at least 60%.

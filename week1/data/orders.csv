@@ -1,0 +1,21 @@
+order_id,customer_name,order_date,status,items,total_inr,payment_status,estimated_delivery_date,delivered_date,return_eligible_until,notes
+NM1001,Asha Verma,2026-12-20,shipped,Cotton T-shirt x2,1598,paid,2026-12-27,,,"In transit, on time."
+NM1002,Rohan Mehta,2026-12-15,delivered,Wireless mouse x1,1299,paid,2026-12-20,2026-12-20,2027-01-19,"Delivered, within return window."
+NM1003,Priya Nair,2026-10-28,delivered,Running shoes x1,3499,paid,2026-11-02,2026-11-02,2026-12-02,"Delivered, return window has passed."
+NM1004,Karan Singh,2026-12-10,delayed,Backpack x1,1999,paid,2026-12-16,,,"Delayed, no delivery update since dispatch."
+NM1005,Meera Joshi,2026-12-24,processing,Ceramic mug set x1,978,paid,2026-12-30,,,Not dispatched yet; cancellation/address change may still be possible via human.
+NM1006,Arjun Patel,2026-12-22,out_for_delivery,Bluetooth speaker x1,2999,paid,2026-12-25,,,Out for delivery today.
+NM1007,Sana Khan,2026-12-18,delivered,Glass water bottle x1,728,paid,2026-12-23,2026-12-23,2027-01-22,Customer may report item arrived cracked.
+NM1008,Vikram Rao,2026-12-17,delivered,Phone case - black x1,578,paid,2026-12-22,2026-12-22,2027-01-21,Customer may report wrong colour received.
+NM1009,Divya Iyer,2026-12-12,return_requested,Winter jacket x1,3999,paid,2026-12-17,2026-12-17,2027-01-16,"Return requested, pickup not yet approved."
+NM1010,Nikhil Shah,2026-11-30,refund_pending,Electric kettle x1,1799,refund_pending,2026-12-05,2026-12-05,2027-01-04,Returned item received and inspected; refund in progress.
+NM1011,Ananya Das,2026-11-20,refunded,Desk lamp x1,1499,refunded,2026-11-25,2026-11-25,2026-12-25,Refund completed.
+NM1012,Rahul Gupta,2026-12-21,cancelled,Yoga mat x1,999,refund_pending,,,,Cancelled before dispatch; refund pending.
+NM1013,Ishita Bose,2026-12-23,processing,Laptop stand x1,2199,payment_failed,2026-12-29,,,Payment failed; customer may say money was deducted.
+NM1014,Manav Kapoor,2026-12-19,shipped,Smartwatch x1,8999,paid_twice_reported,2026-12-26,,,Customer reported double charge; requires human review.
+NM1015,Kavya Reddy,2026-12-16,delivered,Air fryer x1; Silicone spatula x1,6798,paid,2026-12-21,2026-12-21,2027-01-20,Customer may report one item missing from parcel.
+NM1016,Aditya Malhotra,2026-12-14,delivered,4K television 55 inch x1,42999,paid,2026-12-20,2026-12-20,2027-01-19,High-value order; refund/replacement requests require escalation.
+NM1017,Neha Kulkarni,2026-12-24,processing,Notebook pack x3,1047,paid,2026-12-30,,,Customer may request address change before dispatch.
+NM1018,Sameer Sheikh,2026-12-11,shipped,Board game x1,1599,paid,2026-12-18,,,Past estimated delivery date; tracking has not updated.
+NM1019,Pooja Chavan,2026-12-13,delivered,Wireless earbuds x1,2499,paid,2026-12-18,2026-12-18,2027-01-17,Hygiene item if opened; return only if damaged/defective on arrival.
+NM1020,Varun Menon,2026-12-25,processing,Mechanical keyboard x1,5499,paid,2027-01-01,,,"New order, not dispatched."

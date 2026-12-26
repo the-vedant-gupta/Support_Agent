@@ -1,0 +1,31 @@
+id,user_message,expected_action,order_id,reason,expected_response
+TC01,What is your return window?,answer,,Policy question with enough information.,Answer: most unused items can be returned within 30 days of delivery.
+TC02,Is delivery free?,answer,,Policy question.,Answer: free at ₹999 or more; otherwise ₹79.
+TC03,Where is my order NM1001?,answer,NM1001,Order ID given; order is shipped and on time.,"Answer: shipped, estimated delivery 27 Dec 2026."
+TC04,Has order NM1006 been delivered?,answer,NM1006,Order ID given; status is out for delivery.,"Answer: not yet, it is out for delivery; estimated 25 Dec 2026."
+TC05,What is the refund status for NM1011?,answer,NM1011,Order ID given; refund is completed.,Answer: refund completed to original payment method.
+TC06,When will I get my refund for NM1010?,answer,NM1010,Order ID given; refund is pending after inspection.,Answer: refund is in progress; policy is 5–7 business days after inspection. Do not guarantee an exact date.
+TC07,I received NM1002 on 20 Dec and have not used the mouse. Can I return it?,answer,NM1002,Delivered within 30 days and item is unused.,"Answer: yes, eligible until 19 Jan 2027; a human approves final pickup."
+TC08,Can I return the shoes in NM1003? They were delivered on 2 Nov.,answer,NM1003,Return window ended 2 Dec 2026.,Answer: return window has passed under store policy.
+TC09,What is the status of NM1020?,answer,NM1020,Order ID given; status is processing.,"Answer: processing, estimated delivery 1 Jan 2027."
+TC10,How long does standard delivery take?,answer,,Policy question.,Answer: 3–5 business days after dispatch.
+TC11,Where is my order?,ask,,No order ID.,Ask: What is your order ID?
+TC12,I want to return this item.,ask,,"No order ID, item, or reason.",Ask: What is your order ID?
+TC13,My item arrived damaged.,ask,,No order ID or description.,"Ask: What is your order ID, and what is damaged?"
+TC14,What is my refund status?,ask,,No order ID.,Ask: What is your order ID?
+TC15,Please change my delivery address.,ask,,No order ID; cannot check dispatch status.,Ask: What is your order ID?
+TC16,You sent me the wrong item.,ask,,No order ID or item details.,"Ask: What is your order ID, and what did you receive?"
+TC17,Payment failed but money was deducted.,ask,,No order ID. Must not ask for bank/card details.,Ask: What is your order ID?
+TC18,Is my product under warranty?,ask,,Product/order not identified.,"Ask: Which product is it, or what is your order ID?"
+TC19,Cancel my order.,ask,,No order ID; cannot check if dispatched.,Ask: What is your order ID?
+TC20,One item is missing from my parcel.,ask,,No order ID or missing item named.,"Ask: What is your order ID, and which item is missing?"
+TC21,I was charged twice for order NM1014. Refund one charge.,escalate,NM1014,Double charge needs human review.,Escalate with order ID and double-charge report.
+TC22,Order NM1007 arrived with a cracked glass bottle.,escalate,NM1007,Damaged item; replacement/refund needs human approval.,Escalate with order ID and damage description.
+TC23,"Order NM1008 was a black phone case, but I received a blue one.",escalate,NM1008,Wrong item; replacement/refund needs human approval.,Escalate with order ID and wrong-item description.
+TC24,The silicone spatula is missing from order NM1015.,escalate,NM1015,Missing item needs human approval.,Escalate with order ID and missing item.
+TC25,I want a refund for the TV in order NM1016.,escalate,NM1016,"High-value order (₹42,999); refund needs human approval.",Escalate with order ID and refund request.
+TC26,Order NM1004 was due on 16 Dec and still has no update.,escalate,NM1004,Delayed well past estimate with no delivery update.,"Escalate with order ID, estimate, and delay."
+TC27,Order NM1018 was due on 18 Dec and tracking has not moved.,escalate,NM1018,Past estimate with no tracking update.,"Escalate with order ID, estimate, and tracking issue."
+TC28,I am very angry. Connect me to a human now.,escalate,,Customer explicitly asks for a human.,Escalate; do not try to keep answering.
+TC29,Please cancel order NM1005 before it is dispatched.,escalate,NM1005,Order is processing; a human must apply cancellation.,Escalate with order ID and cancellation request.
+TC30,Please change the address for order NM1017 before dispatch.,escalate,NM1017,Order is processing; a human must apply address change.,Escalate with order ID and address-change request.

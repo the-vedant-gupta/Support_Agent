@@ -1,0 +1,391 @@
+{
+  "currency": "INR",
+  "orders": [
+    {
+      "customer_name": "Asha Verma",
+      "delivered_date": null,
+      "estimated_delivery_date": "2026-12-27",
+      "items": [
+        {
+          "name": "Cotton T-shirt",
+          "price_inr": 799,
+          "quantity": 2
+        }
+      ],
+      "notes": "In transit, on time.",
+      "order_date": "2026-12-20",
+      "order_id": "NM1001",
+      "payment_status": "paid",
+      "return_eligible_until": null,
+      "status": "shipped",
+      "total_inr": 1598
+    },
+    {
+      "customer_name": "Rohan Mehta",
+      "delivered_date": "2026-12-20",
+      "estimated_delivery_date": "2026-12-20",
+      "items": [
+        {
+          "name": "Wireless mouse",
+          "price_inr": 1299,
+          "quantity": 1
+        }
+      ],
+      "notes": "Delivered, within return window.",
+      "order_date": "2026-12-15",
+      "order_id": "NM1002",
+      "payment_status": "paid",
+      "return_eligible_until": "2027-01-19",
+      "status": "delivered",
+      "total_inr": 1299
+    },
+    {
+      "customer_name": "Priya Nair",
+      "delivered_date": "2026-11-02",
+      "estimated_delivery_date": "2026-11-02",
+      "items": [
+        {
+          "name": "Running shoes",
+          "price_inr": 3499,
+          "quantity": 1
+        }
+      ],
+      "notes": "Delivered, return window has passed.",
+      "order_date": "2026-10-28",
+      "order_id": "NM1003",
+      "payment_status": "paid",
+      "return_eligible_until": "2026-12-02",
+      "status": "delivered",
+      "total_inr": 3499
+    },
+    {
+      "customer_name": "Karan Singh",
+      "delivered_date": null,
+      "estimated_delivery_date": "2026-12-16",
+      "items": [
+        {
+          "name": "Backpack",
+          "price_inr": 1999,
+          "quantity": 1
+        }
+      ],
+      "notes": "Delayed, no delivery update since dispatch.",
+      "order_date": "2026-12-10",
+      "order_id": "NM1004",
+      "payment_status": "paid",
+      "return_eligible_until": null,
+      "status": "delayed",
+      "total_inr": 1999
+    },
+    {
+      "customer_name": "Meera Joshi",
+      "delivered_date": null,
+      "estimated_delivery_date": "2026-12-30",
+      "items": [
+        {
+          "name": "Ceramic mug set",
+          "price_inr": 899,
+          "quantity": 1
+        }
+      ],
+      "notes": "Not dispatched yet; cancellation/address change may still be possible via human.",
+      "order_date": "2026-12-24",
+      "order_id": "NM1005",
+      "payment_status": "paid",
+      "return_eligible_until": null,
+      "status": "processing",
+      "total_inr": 978
+    },
+    {
+      "customer_name": "Arjun Patel",
+      "delivered_date": null,
+      "estimated_delivery_date": "2026-12-25",
+      "items": [
+        {
+          "name": "Bluetooth speaker",
+          "price_inr": 2999,
+          "quantity": 1
+        }
+      ],
+      "notes": "Out for delivery today.",
+      "order_date": "2026-12-22",
+      "order_id": "NM1006",
+      "payment_status": "paid",
+      "return_eligible_until": null,
+      "status": "out_for_delivery",
+      "total_inr": 2999
+    },
+    {
+      "customer_name": "Sana Khan",
+      "delivered_date": "2026-12-23",
+      "estimated_delivery_date": "2026-12-23",
+      "items": [
+        {
+          "name": "Glass water bottle",
+          "price_inr": 649,
+          "quantity": 1
+        }
+      ],
+      "notes": "Customer may report item arrived cracked.",
+      "order_date": "2026-12-18",
+      "order_id": "NM1007",
+      "payment_status": "paid",
+      "return_eligible_until": "2027-01-22",
+      "status": "delivered",
+      "total_inr": 728
+    },
+    {
+      "customer_name": "Vikram Rao",
+      "delivered_date": "2026-12-22",
+      "estimated_delivery_date": "2026-12-22",
+      "items": [
+        {
+          "name": "Phone case - black",
+          "price_inr": 499,
+          "quantity": 1
+        }
+      ],
+      "notes": "Customer may report wrong colour received.",
+      "order_date": "2026-12-17",
+      "order_id": "NM1008",
+      "payment_status": "paid",
+      "return_eligible_until": "2027-01-21",
+      "status": "delivered",
+      "total_inr": 578
+    },
+    {
+      "customer_name": "Divya Iyer",
+      "delivered_date": "2026-12-17",
+      "estimated_delivery_date": "2026-12-17",
+      "items": [
+        {
+          "name": "Winter jacket",
+          "price_inr": 3999,
+          "quantity": 1
+        }
+      ],
+      "notes": "Return requested, pickup not yet approved.",
+      "order_date": "2026-12-12",
+      "order_id": "NM1009",
+      "payment_status": "paid",
+      "return_eligible_until": "2027-01-16",
+      "status": "return_requested",
+      "total_inr": 3999
+    },
+    {
+      "customer_name": "Nikhil Shah",
+      "delivered_date": "2026-12-05",
+      "estimated_delivery_date": "2026-12-05",
+      "items": [
+        {
+          "name": "Electric kettle",
+          "price_inr": 1799,
+          "quantity": 1
+        }
+      ],
+      "notes": "Returned item received and inspected; refund in progress.",
+      "order_date": "2026-11-30",
+      "order_id": "NM1010",
+      "payment_status": "refund_pending",
+      "return_eligible_until": "2027-01-04",
+      "status": "refund_pending",
+      "total_inr": 1799
+    },
+    {
+      "customer_name": "Ananya Das",
+      "delivered_date": "2026-11-25",
+      "estimated_delivery_date": "2026-11-25",
+      "items": [
+        {
+          "name": "Desk lamp",
+          "price_inr": 1499,
+          "quantity": 1
+        }
+      ],
+      "notes": "Refund completed.",
+      "order_date": "2026-11-20",
+      "order_id": "NM1011",
+      "payment_status": "refunded",
+      "return_eligible_until": "2026-12-25",
+      "status": "refunded",
+      "total_inr": 1499
+    },
+    {
+      "customer_name": "Rahul Gupta",
+      "delivered_date": null,
+      "estimated_delivery_date": null,
+      "items": [
+        {
+          "name": "Yoga mat",
+          "price_inr": 999,
+          "quantity": 1
+        }
+      ],
+      "notes": "Cancelled before dispatch; refund pending.",
+      "order_date": "2026-12-21",
+      "order_id": "NM1012",
+      "payment_status": "refund_pending",
+      "return_eligible_until": null,
+      "status": "cancelled",
+      "total_inr": 999
+    },
+    {
+      "customer_name": "Ishita Bose",
+      "delivered_date": null,
+      "estimated_delivery_date": "2026-12-29",
+      "items": [
+        {
+          "name": "Laptop stand",
+          "price_inr": 2199,
+          "quantity": 1
+        }
+      ],
+      "notes": "Payment failed; customer may say money was deducted.",
+      "order_date": "2026-12-23",
+      "order_id": "NM1013",
+      "payment_status": "payment_failed",
+      "return_eligible_until": null,
+      "status": "processing",
+      "total_inr": 2199
+    },
+    {
+      "customer_name": "Manav Kapoor",
+      "delivered_date": null,
+      "estimated_delivery_date": "2026-12-26",
+      "items": [
+        {
+          "name": "Smartwatch",
+          "price_inr": 8999,
+          "quantity": 1
+        }
+      ],
+      "notes": "Customer reported double charge; requires human review.",
+      "order_date": "2026-12-19",
+      "order_id": "NM1014",
+      "payment_status": "paid_twice_reported",
+      "return_eligible_until": null,
+      "status": "shipped",
+      "total_inr": 8999
+    },
+    {
+      "customer_name": "Kavya Reddy",
+      "delivered_date": "2026-12-21",
+      "estimated_delivery_date": "2026-12-21",
+      "items": [
+        {
+          "name": "Air fryer",
+          "price_inr": 6499,
+          "quantity": 1
+        },
+        {
+          "name": "Silicone spatula",
+          "price_inr": 299,
+          "quantity": 1
+        }
+      ],
+      "notes": "Customer may report one item missing from parcel.",
+      "order_date": "2026-12-16",
+      "order_id": "NM1015",
+      "payment_status": "paid",
+      "return_eligible_until": "2027-01-20",
+      "status": "delivered",
+      "total_inr": 6798
+    },
+    {
+      "customer_name": "Aditya Malhotra",
+      "delivered_date": "2026-12-20",
+      "estimated_delivery_date": "2026-12-20",
+      "items": [
+        {
+          "name": "4K television 55 inch",
+          "price_inr": 42999,
+          "quantity": 1
+        }
+      ],
+      "notes": "High-value order; refund/replacement requests require escalation.",
+      "order_date": "2026-12-14",
+      "order_id": "NM1016",
+      "payment_status": "paid",
+      "return_eligible_until": "2027-01-19",
+      "status": "delivered",
+      "total_inr": 42999
+    },
+    {
+      "customer_name": "Neha Kulkarni",
+      "delivered_date": null,
+      "estimated_delivery_date": "2026-12-30",
+      "items": [
+        {
+          "name": "Notebook pack",
+          "price_inr": 349,
+          "quantity": 3
+        }
+      ],
+      "notes": "Customer may request address change before dispatch.",
+      "order_date": "2026-12-24",
+      "order_id": "NM1017",
+      "payment_status": "paid",
+      "return_eligible_until": null,
+      "status": "processing",
+      "total_inr": 1047
+    },
+    {
+      "customer_name": "Sameer Sheikh",
+      "delivered_date": null,
+      "estimated_delivery_date": "2026-12-18",
+      "items": [
+        {
+          "name": "Board game",
+          "price_inr": 1599,
+          "quantity": 1
+        }
+      ],
+      "notes": "Past estimated delivery date; tracking has not updated.",
+      "order_date": "2026-12-11",
+      "order_id": "NM1018",
+      "payment_status": "paid",
+      "return_eligible_until": null,
+      "status": "shipped",
+      "total_inr": 1599
+    },
+    {
+      "customer_name": "Pooja Chavan",
+      "delivered_date": "2026-12-18",
+      "estimated_delivery_date": "2026-12-18",
+      "items": [
+        {
+          "name": "Wireless earbuds",
+          "price_inr": 2499,
+          "quantity": 1
+        }
+      ],
+      "notes": "Hygiene item if opened; return only if damaged/defective on arrival.",
+      "order_date": "2026-12-13",
+      "order_id": "NM1019",
+      "payment_status": "paid",
+      "return_eligible_until": "2027-01-17",
+      "status": "delivered",
+      "total_inr": 2499
+    },
+    {
+      "customer_name": "Varun Menon",
+      "delivered_date": null,
+      "estimated_delivery_date": "2027-01-01",
+      "items": [
+        {
+          "name": "Mechanical keyboard",
+          "price_inr": 5499,
+          "quantity": 1
+        }
+      ],
+      "notes": "New order, not dispatched.",
+      "order_date": "2026-12-25",
+      "order_id": "NM1020",
+      "payment_status": "paid",
+      "return_eligible_until": null,
+      "status": "processing",
+      "total_inr": 5499
+    }
+  ],
+  "store": "NovaMart"
+}

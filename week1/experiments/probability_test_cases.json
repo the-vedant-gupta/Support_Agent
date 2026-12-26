@@ -1,0 +1,152 @@
+[
+  {
+    "id": "P01",
+    "user_message": "What is your return window?",
+    "evidence": "policy_clear",
+    "p_ready": 0.7658,
+    "p_missing": 0.1622,
+    "p_human": 0.0721,
+    "action": "answer",
+    "reason": "P(ready to answer) is at least 70% and human risk is below threshold."
+  },
+  {
+    "id": "P02",
+    "user_message": "Where is my order?",
+    "evidence": "order_id_missing;missing_key_info",
+    "p_ready": 0.0223,
+    "p_missing": 0.8528,
+    "p_human": 0.1249,
+    "action": "ask",
+    "reason": "P(missing information) is at least 40%; ask one focused question."
+  },
+  {
+    "id": "P03",
+    "user_message": "Where is order NM1001?",
+    "evidence": "order_id_provided;order_status_clear",
+    "p_ready": 0.8346,
+    "p_missing": 0.0541,
+    "p_human": 0.1113,
+    "action": "answer",
+    "reason": "P(ready to answer) is at least 70% and human risk is below threshold."
+  },
+  {
+    "id": "P04",
+    "user_message": "I want to return this item.",
+    "evidence": "order_id_missing;missing_key_info",
+    "p_ready": 0.0223,
+    "p_missing": 0.8528,
+    "p_human": 0.1249,
+    "action": "ask",
+    "reason": "P(missing information) is at least 40%; ask one focused question."
+  },
+  {
+    "id": "P05",
+    "user_message": "Can I return NM1002? It is unused.",
+    "evidence": "order_id_provided;policy_clear;order_status_clear",
+    "p_ready": 0.9485,
+    "p_missing": 0.0217,
+    "p_human": 0.0298,
+    "action": "answer",
+    "reason": "P(ready to answer) is at least 70% and human risk is below threshold."
+  },
+  {
+    "id": "P06",
+    "user_message": "My item arrived damaged.",
+    "evidence": "order_id_missing;missing_key_info;high_risk_signal",
+    "p_ready": 0.0033,
+    "p_missing": 0.3119,
+    "p_human": 0.6849,
+    "action": "escalate",
+    "reason": "P(needs human) is at least 60%."
+  },
+  {
+    "id": "P07",
+    "user_message": "Order NM1007 arrived cracked.",
+    "evidence": "order_id_provided;high_risk_signal",
+    "p_ready": 0.0876,
+    "p_missing": 0.0365,
+    "p_human": 0.8759,
+    "action": "escalate",
+    "reason": "P(needs human) is at least 60%."
+  },
+  {
+    "id": "P08",
+    "user_message": "I was charged twice for NM1014.",
+    "evidence": "order_id_provided;high_risk_signal",
+    "p_ready": 0.0876,
+    "p_missing": 0.0365,
+    "p_human": 0.8759,
+    "action": "escalate",
+    "reason": "P(needs human) is at least 60%."
+  },
+  {
+    "id": "P09",
+    "user_message": "Connect me to a human.",
+    "evidence": "human_requested",
+    "p_ready": 0.0292,
+    "p_missing": 0.0351,
+    "p_human": 0.9357,
+    "action": "escalate",
+    "reason": "Customer explicitly asked for a human."
+  },
+  {
+    "id": "P10",
+    "user_message": "Refund status?",
+    "evidence": "order_id_missing;missing_key_info",
+    "p_ready": 0.0223,
+    "p_missing": 0.8528,
+    "p_human": 0.1249,
+    "action": "ask",
+    "reason": "P(missing information) is at least 40%; ask one focused question."
+  },
+  {
+    "id": "P11",
+    "user_message": "Refund status for NM1010?",
+    "evidence": "order_id_provided;order_status_clear",
+    "p_ready": 0.8346,
+    "p_missing": 0.0541,
+    "p_human": 0.1113,
+    "action": "answer",
+    "reason": "P(ready to answer) is at least 70% and human risk is below threshold."
+  },
+  {
+    "id": "P12",
+    "user_message": "The app says delivered, but I did not receive NM1006.",
+    "evidence": "order_id_provided;evidence_conflict",
+    "p_ready": 0.1268,
+    "p_missing": 0.1408,
+    "p_human": 0.7324,
+    "action": "escalate",
+    "reason": "P(needs human) is at least 60%."
+  },
+  {
+    "id": "P13",
+    "user_message": "Is delivery free?",
+    "evidence": "policy_clear",
+    "p_ready": 0.7658,
+    "p_missing": 0.1622,
+    "p_human": 0.0721,
+    "action": "answer",
+    "reason": "P(ready to answer) is at least 70% and human risk is below threshold."
+  },
+  {
+    "id": "P14",
+    "user_message": "Change my address.",
+    "evidence": "order_id_missing;missing_key_info",
+    "p_ready": 0.0223,
+    "p_missing": 0.8528,
+    "p_human": 0.1249,
+    "action": "ask",
+    "reason": "P(missing information) is at least 40%; ask one focused question."
+  },
+  {
+    "id": "P15",
+    "user_message": "Change address for NM1017 before dispatch.",
+    "evidence": "order_id_provided;order_status_clear;high_risk_signal",
+    "p_ready": 0.1623,
+    "p_missing": 0.0263,
+    "p_human": 0.8114,
+    "action": "escalate",
+    "reason": "P(needs human) is at least 60%."
+  }
+]
