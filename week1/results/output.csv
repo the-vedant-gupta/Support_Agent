@@ -1,0 +1,31 @@
+id,user_message,order_id,evidence,expected_action,predicted_action,correct,p_ready,p_missing,p_human,reason
+TC01,What is your return window?,,policy_clear,answer,answer,true,0.7658,0.1622,0.0721,P(ready to answer) is at least 70% and human risk is below threshold.
+TC02,Is delivery free?,,policy_clear,answer,answer,true,0.7658,0.1622,0.0721,P(ready to answer) is at least 70% and human risk is below threshold.
+TC03,Where is my order NM1001?,NM1001,order_id_provided;order_status_clear,answer,answer,true,0.8346,0.0541,0.1113,P(ready to answer) is at least 70% and human risk is below threshold.
+TC04,Has order NM1006 been delivered?,NM1006,order_id_provided;order_status_clear,answer,answer,true,0.8346,0.0541,0.1113,P(ready to answer) is at least 70% and human risk is below threshold.
+TC05,What is the refund status for NM1011?,NM1011,order_id_provided;order_status_clear,answer,answer,true,0.8346,0.0541,0.1113,P(ready to answer) is at least 70% and human risk is below threshold.
+TC06,When will I get my refund for NM1010?,NM1010,order_id_provided;order_status_clear,answer,answer,true,0.8346,0.0541,0.1113,P(ready to answer) is at least 70% and human risk is below threshold.
+TC07,I received NM1002 on 20 Dec and have not used the mouse. Can I return it?,NM1002,order_id_provided;policy_clear;order_status_clear,answer,answer,true,0.9485,0.0217,0.0298,P(ready to answer) is at least 70% and human risk is below threshold.
+TC08,Can I return the shoes in NM1003? They were delivered on 2 Nov.,NM1003,order_id_provided;policy_clear;order_status_clear,answer,answer,true,0.9485,0.0217,0.0298,P(ready to answer) is at least 70% and human risk is below threshold.
+TC09,What is the status of NM1020?,NM1020,order_id_provided;order_status_clear,answer,answer,true,0.8346,0.0541,0.1113,P(ready to answer) is at least 70% and human risk is below threshold.
+TC10,How long does standard delivery take?,,policy_clear,answer,answer,true,0.7658,0.1622,0.0721,P(ready to answer) is at least 70% and human risk is below threshold.
+TC11,Where is my order?,,order_id_missing;missing_key_info,ask,ask,true,0.0223,0.8528,0.1249,P(missing information) is at least 40%; ask one focused question.
+TC12,I want to return this item.,,order_id_missing;missing_key_info,ask,ask,true,0.0223,0.8528,0.1249,P(missing information) is at least 40%; ask one focused question.
+TC13,My item arrived damaged.,,order_id_missing;missing_key_info;high_risk_signal,ask,escalate,false,0.0033,0.3119,0.6849,P(needs human) is at least 60%.
+TC14,What is my refund status?,,order_id_missing;missing_key_info,ask,ask,true,0.0223,0.8528,0.1249,P(missing information) is at least 40%; ask one focused question.
+TC15,Please change my delivery address.,,order_id_missing;missing_key_info,ask,ask,true,0.0223,0.8528,0.1249,P(missing information) is at least 40%; ask one focused question.
+TC16,You sent me the wrong item.,,order_id_missing;missing_key_info;high_risk_signal,ask,escalate,false,0.0033,0.3119,0.6849,P(needs human) is at least 60%.
+TC17,Payment failed but money was deducted.,,order_id_missing;missing_key_info;high_risk_signal,ask,escalate,false,0.0033,0.3119,0.6849,P(needs human) is at least 60%.
+TC18,Is my product under warranty?,,missing_key_info,ask,ask,true,0.1333,0.6800,0.1867,P(missing information) is at least 40%; ask one focused question.
+TC19,Cancel my order.,,order_id_missing;missing_key_info,ask,ask,true,0.0223,0.8528,0.1249,P(missing information) is at least 40%; ask one focused question.
+TC20,One item is missing from my parcel.,,order_id_missing;missing_key_info;high_risk_signal,ask,escalate,false,0.0033,0.3119,0.6849,P(needs human) is at least 60%.
+TC21,I was charged twice for order NM1014. Refund one charge.,NM1014,order_id_provided;high_risk_signal,escalate,escalate,true,0.0876,0.0365,0.8759,P(needs human) is at least 60%.
+TC22,Order NM1007 arrived with a cracked glass bottle.,NM1007,order_id_provided;high_risk_signal,escalate,escalate,true,0.0876,0.0365,0.8759,P(needs human) is at least 60%.
+TC23,"Order NM1008 was a black phone case, but I received a blue one.",NM1008,order_id_provided;high_risk_signal,escalate,escalate,true,0.0876,0.0365,0.8759,P(needs human) is at least 60%.
+TC24,The silicone spatula is missing from order NM1015.,NM1015,order_id_provided;high_risk_signal,escalate,escalate,true,0.0876,0.0365,0.8759,P(needs human) is at least 60%.
+TC25,I want a refund for the TV in order NM1016.,NM1016,order_id_provided;high_risk_signal,escalate,escalate,true,0.0876,0.0365,0.8759,P(needs human) is at least 60%.
+TC26,Order NM1004 was due on 16 Dec and still has no update.,NM1004,order_id_provided;evidence_conflict,escalate,escalate,true,0.1268,0.1408,0.7324,P(needs human) is at least 60%.
+TC27,Order NM1018 was due on 18 Dec and tracking has not moved.,NM1018,order_id_provided;evidence_conflict,escalate,escalate,true,0.1268,0.1408,0.7324,P(needs human) is at least 60%.
+TC28,I am very angry. Connect me to a human now.,,human_requested,escalate,escalate,true,0.0292,0.0351,0.9357,Customer explicitly asked for a human.
+TC29,Please cancel order NM1005 before it is dispatched.,NM1005,order_id_provided;order_status_clear;high_risk_signal,escalate,escalate,true,0.1623,0.0263,0.8114,P(needs human) is at least 60%.
+TC30,Please change the address for order NM1017 before dispatch.,NM1017,order_id_provided;order_status_clear;high_risk_signal,escalate,escalate,true,0.1623,0.0263,0.8114,P(needs human) is at least 60%.
