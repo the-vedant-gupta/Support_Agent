@@ -105,9 +105,6 @@ See [the generated results](results/output.md) and
 - [x] Create 15 probability examples.
 - [x] Evaluate the engine on the 30 labelled cases.
 - [x] Document the four failures and their causes.
-- [ ] Implement and evaluate improvements to clarification versus escalation.
-- [ ] Integrate customer messages, policy/order lookup, and conversation state.
-- [ ] Generate replies and human handoff tickets, then build an end-to-end demo.
 
 Future evaluation should track wrong answers, unnecessary questions,
 unnecessary or premature escalations, and missed escalations separately.
